@@ -3,22 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Решение: монетка, жребий, колесо, кубики</title>
+<meta name="theme-color" content="#101826">
+<meta name="description" content="Бесплатное приложение для Android. Подбросьте монетку, выберите победителя на колесе или сравните варианты по своим критериям. Без рекламы и подписок.">
+<title>Решение — монетка, жребий, колесо и кубики для Android</title>
 <style>
-body{margin:0;font:17px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#0E0E14;color:#fff}
-main{max-width:640px;margin:0 auto;padding:56px 20px}
-.brand{color:#C9A227;letter-spacing:.1em;font-weight:700;font-size:13px}
-h1{font-size:30px;margin:8px 0 12px}
-p{color:rgba(255,255,255,.75)}
-a{color:#9C94FF}
+*{box-sizing:border-box}
+body{margin:0;background:#101826;color:#f5f5f3;font:17px/1.55 system-ui,sans-serif}
+main{max-width:780px;margin:auto;padding:clamp(26px,7vw,70px) 22px 40px}
+header{position:relative;border-bottom:1px solid #354153;padding-bottom:34px}
+.brand{color:#edc681;font-weight:700;font-size:13px;letter-spacing:.16em}
+h1,h2{line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,68px);letter-spacing:-.045em;margin:12px 0 22px}
+h2{font-size:clamp(22px,4vw,29px);margin:32px 0 14px}
+p{margin:10px 0;color:#d9e0ec}
+.lead{max-width:32em;font-size:clamp(18px,3vw,22px)}
+.coin{position:absolute;right:0;top:0;width:clamp(54px,14vw,108px);color:#ffdb91}
+a{color:#ffda95;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #93cffe;outline-offset:4px}
+.store{display:inline-block;font-size:16px;font-weight:750;line-height:1.3;padding:15px 20px;margin:14px 0 4px;background:#ffd58a;color:#162032;border-radius:14px;text-decoration:none}
+.store:hover{background:#ffe5b6}
+footer{border-top:1px solid #354153;margin-top:34px;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;font-size:15px}
+@media(max-width:420px){main{padding-inline:17px}.store{padding-inline:14px;font-size:15px}}
 </style>
 </head>
 <body>
 <main>
+<header>
 <div class="brand">КРОНИД</div>
-<h1>Решение: монетка, жребий, колесо, кубики</h1>
-<p>Монетка, жребий, колесо с огнями, объёмные кубики, Тайный Санта, команды, считалочки и взвешенные решения. Честный генератор без подыгрыша, результат — картинкой в чат. Без рекламы, без интернета, без регистрации: история и списки хранятся только на телефоне. Платите один раз.</p>
-<p><a href="https://www.rustore.ru/catalog/app/ru.kronid.reshenie">Решение в RuStore</a> · <a href="privacy.html">Политика конфиденциальности</a> · <a href="mailto:info@reotest.ru">info@reotest.ru</a></p>
+<svg viewBox="0 0 100 100" class="coin" aria-hidden="true">
+<defs><linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#fff0c4"/><stop offset=".55" stop-color="#efb858"/><stop offset="1" stop-color="#bf7925"/></linearGradient></defs>
+<circle cx="50" cy="52" r="47" fill="#885117"/><circle cx="50" cy="49" r="46" fill="url(#gold)" stroke="currentColor" stroke-width="2"/>
+<circle cx="50" cy="49" r="39" fill="none" stroke="#a86a24" stroke-width="4" stroke-dasharray="1.3 3"/>
+<circle cx="50" cy="49" r="32" fill="none" stroke="#ffe8a6" stroke-width="2"/>
+<path d="M33 49l11 11 23-24" stroke="#8f541b" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+</svg>
+<h1>Решение</h1>
+<p class="lead">Кто начнёт игру? Куда поехать в выходные? Бросьте жребий или сравните варианты по важным для вас критериям.</p>
+<a class="store" href="https://www.rustore.ru/catalog/app/ru.kronid.reshenie">Установить бесплатно в RuStore</a>
+<p>Для Android. Без рекламы и подписок.</p>
+</header>
+<section>
+<h2>Что доступно бесплатно</h2>
+<p>Подбросьте монетку, раскрутите колесо, бросьте кубики или разделитесь на команды. Для сложного выбора запишите плюсы и минусы и сравните варианты по нескольким критериям. Результатом можно поделиться в виде картинки.</p>
+<p>В версии 1.0.0 доступны 16 инструментов. Встроенных покупок в ней нет. Розыгрыши работают без интернета, а списки и история хранятся на телефоне.</p>
+</section>
+<section>
+<h2>Что меняется в версии 1.6.0</h2>
+<p>Все прежние инструменты остаются бесплатными. Семнадцатый — «Палец судьбы». Коснитесь экрана вместе, и приложение выберет одного из участников.</p>
+<p>«Решение Плюс» — необязательная разовая покупка за <strong>99 ₽</strong>. Она открывает восемь инструментов и отправку видео. Можно вести очередь без повторов, провести тайное голосование, найти совпадения вдвоём, устроить турнир, тянуть соломинки, играть на выбывание, разыграть призы и вести дневник решений.</p>
+<p>Для покупки и проверки доступа нужен интернет. Чтобы восстановить «Плюс», войдите в тот же аккаунт RuStore и выберите «Ещё» → «Решение Плюс» → «Восстановить покупку».</p>
+</section>
+<footer><a href="privacy.html">Политика конфиденциальности</a><a href="mailto:info@reotest.ru">info@reotest.ru</a></footer>
 </main>
 </body>
 </html>
